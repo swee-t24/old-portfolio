@@ -1,0 +1,7 @@
+*{margin: 0;
+padding: 7px;}
+.fenet{display: flex;
+       flex-wrap: wrap;
+       flex-basis: 50%;
+       min-width: 250px; }
+
